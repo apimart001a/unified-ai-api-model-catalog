@@ -1,6 +1,6 @@
 # Unified model catalog
 
-57 models captured from `https://apimart.ai/en/pricing` on 2026-12-03T07:45:27Z.
+57 models captured from `https://apimart.ai/en/pricing` on 2026-12-04T15:00:21Z.
 
 | Model id | Display name | Alias | Modality | Billing unit | Headline |
 | --- | --- | --- | --- | --- | --- |
